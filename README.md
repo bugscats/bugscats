@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,50:7C3AED,100:06B6D4&amp;height=220&amp;section=header&amp;text=bugscats&amp;fontSize=50&amp;fontColor=FFFFFF&amp;animation=fadeIn&amp;fontAlignY=35&amp;desc=One%20cat,%20many%20bugs,%20endless%20curiosity&amp;descSize=18&amp;descAlignY=55" alt="bugscats profile header">
+  <img width="100%" src="assets/night/studio.gif" alt="bugscats profile header">
 </p>
 
 <p align="center">
